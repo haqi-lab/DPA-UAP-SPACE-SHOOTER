@@ -9,13 +9,13 @@ Space Shooter itu game di mana kita sebagai player menggerakkan pesawat untuk me
 3. Deswita Maharani                            NPM : 2617052059
 
 ## Fitur Game
-1.Tembakan otomatis
-2.Musuh muncul di posisi acak
-3.skor +10 per musuh
-4.3 nyawa
-5.Musuh makin cepat seiring skor naik
-6.layar Game Over dengan pilihan main lagi (R) atau keluar (Q)
-7.tampilan berwarna
+Tembakan otomatis.
+Musuh acak.
+Ada skor.
+Ada nyawa.
+Tampilan berwarna.
+Tingkat kesulitan naik.
+Layar game over.
 
 
 ## Tujuan Project
