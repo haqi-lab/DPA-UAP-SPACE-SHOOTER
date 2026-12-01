@@ -73,7 +73,7 @@ int main() {
             int interval = max(8, 20 - score / 50);  
             if (frame % interval == 0)
                 for (auto& e : musuh) e.y++;
-            if (frame % 60 == 0) musuh.push_back({rand() % W, 1});
+            if (frame % 60 == 0) musuh.push_back({rand() % (W - 2) + 1, 1});
             checkHits();
 
             for (size_t i = 0; i < musuh.size();)
